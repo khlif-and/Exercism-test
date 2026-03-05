@@ -1,0 +1,4 @@
+*.wat linguist-language=WebAssembly
+*.wasm linguist-language=WebAssembly
+*.js linguist-vendored
+*.json linguist-vendored
